@@ -1,0 +1,190 @@
+[2025-11-19T13:41:17.401+0000] {processor.py:186} INFO - Started process (PID=9806) to work on /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:41:17.401+0000] {processor.py:914} INFO - Processing file /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py for tasks to queue
+[2025-11-19T13:41:17.404+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:41:17.403+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:41:17.416+0000] {processor.py:925} INFO - DAG(s) 'medallion_etl_pipeline' retrieved from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:41:17.513+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:41:17.513+0000] {override.py:1900} INFO - Created Permission View: can read on DAG:medallion_etl_pipeline
+[2025-11-19T13:41:17.525+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:41:17.524+0000] {override.py:1900} INFO - Created Permission View: can edit on DAG:medallion_etl_pipeline
+[2025-11-19T13:41:17.537+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:41:17.537+0000] {override.py:1900} INFO - Created Permission View: can delete on DAG:medallion_etl_pipeline
+[2025-11-19T13:41:17.556+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:41:17.556+0000] {override.py:1900} INFO - Created Permission View: can read on DAG Run:medallion_etl_pipeline
+[2025-11-19T13:41:17.565+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:41:17.565+0000] {override.py:1900} INFO - Created Permission View: menu access on DAG Run:medallion_etl_pipeline
+[2025-11-19T13:41:17.573+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:41:17.573+0000] {override.py:1900} INFO - Created Permission View: can delete on DAG Run:medallion_etl_pipeline
+[2025-11-19T13:41:17.581+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:41:17.581+0000] {override.py:1900} INFO - Created Permission View: can create on DAG Run:medallion_etl_pipeline
+[2025-11-19T13:41:17.581+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:41:17.581+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:41:17.592+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:41:17.592+0000] {dag.py:3262} INFO - Creating ORM DAG for medallion_etl_pipeline
+[2025-11-19T13:41:17.599+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:41:17.599+0000] {dag.py:4180} INFO - Setting next_dagrun for medallion_etl_pipeline to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:41:17.615+0000] {processor.py:208} INFO - Processing /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py took 0.220 seconds
+[2025-11-19T13:42:52.604+0000] {processor.py:186} INFO - Started process (PID=10025) to work on /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:42:52.606+0000] {processor.py:914} INFO - Processing file /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py for tasks to queue
+[2025-11-19T13:42:52.609+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:42:52.608+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:42:52.620+0000] {processor.py:925} INFO - DAG(s) 'medallion_etl_pipeline' retrieved from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:42:52.638+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:42:52.638+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:42:52.658+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:42:52.658+0000] {dag.py:4180} INFO - Setting next_dagrun for medallion_etl_pipeline to 2025-11-19 00:00:00+00:00, run_after=2025-11-20 00:00:00+00:00
+[2025-11-19T13:42:52.678+0000] {processor.py:208} INFO - Processing /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py took 0.080 seconds
+[2025-11-19T13:43:55.444+0000] {processor.py:186} INFO - Started process (PID=10298) to work on /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:43:55.452+0000] {processor.py:914} INFO - Processing file /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py for tasks to queue
+[2025-11-19T13:43:55.454+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:43:55.454+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:43:55.465+0000] {processor.py:925} INFO - DAG(s) 'medallion_etl_pipeline' retrieved from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:43:55.484+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:43:55.484+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:43:55.507+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:43:55.506+0000] {dag.py:4180} INFO - Setting next_dagrun for medallion_etl_pipeline to 2025-11-19 00:00:00+00:00, run_after=2025-11-20 00:00:00+00:00
+[2025-11-19T13:43:55.532+0000] {processor.py:208} INFO - Processing /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py took 0.093 seconds
+[2025-11-19T13:44:29.565+0000] {processor.py:186} INFO - Started process (PID=10336) to work on /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:44:29.572+0000] {processor.py:914} INFO - Processing file /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py for tasks to queue
+[2025-11-19T13:44:29.574+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:44:29.573+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:44:29.581+0000] {processor.py:925} INFO - DAG(s) 'medallion_etl_pipeline' retrieved from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:44:29.595+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:44:29.595+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:44:29.612+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:44:29.612+0000] {dag.py:4180} INFO - Setting next_dagrun for medallion_etl_pipeline to 2025-11-19 00:00:00+00:00, run_after=2025-11-20 00:00:00+00:00
+[2025-11-19T13:44:29.629+0000] {processor.py:208} INFO - Processing /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py took 0.068 seconds
+[2025-11-19T13:45:25.862+0000] {processor.py:186} INFO - Started process (PID=10725) to work on /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:45:25.868+0000] {processor.py:914} INFO - Processing file /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py for tasks to queue
+[2025-11-19T13:45:25.870+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:45:25.870+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:45:25.879+0000] {processor.py:925} INFO - DAG(s) 'medallion_etl_pipeline' retrieved from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:45:25.894+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:45:25.893+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:45:25.910+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:45:25.909+0000] {dag.py:4180} INFO - Setting next_dagrun for medallion_etl_pipeline to 2025-11-19 00:00:00+00:00, run_after=2025-11-20 00:00:00+00:00
+[2025-11-19T13:45:25.926+0000] {processor.py:208} INFO - Processing /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py took 0.068 seconds
+[2025-11-19T13:46:20.247+0000] {processor.py:186} INFO - Started process (PID=10785) to work on /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:46:20.249+0000] {processor.py:914} INFO - Processing file /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py for tasks to queue
+[2025-11-19T13:46:20.251+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:46:20.251+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:46:20.261+0000] {processor.py:925} INFO - DAG(s) 'medallion_etl_pipeline' retrieved from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:46:20.276+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:46:20.275+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:46:20.294+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:46:20.294+0000] {dag.py:4180} INFO - Setting next_dagrun for medallion_etl_pipeline to 2025-11-19 00:00:00+00:00, run_after=2025-11-20 00:00:00+00:00
+[2025-11-19T13:46:20.316+0000] {processor.py:208} INFO - Processing /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py took 0.074 seconds
+[2025-11-19T13:47:11.155+0000] {processor.py:186} INFO - Started process (PID=10846) to work on /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:47:11.156+0000] {processor.py:914} INFO - Processing file /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py for tasks to queue
+[2025-11-19T13:47:11.159+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:47:11.159+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:47:11.167+0000] {processor.py:925} INFO - DAG(s) 'medallion_etl_pipeline' retrieved from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:47:11.180+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:47:11.180+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:47:11.195+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:47:11.195+0000] {dag.py:4180} INFO - Setting next_dagrun for medallion_etl_pipeline to 2025-11-19 00:00:00+00:00, run_after=2025-11-20 00:00:00+00:00
+[2025-11-19T13:47:11.212+0000] {processor.py:208} INFO - Processing /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py took 0.062 seconds
+[2025-11-19T13:48:03.918+0000] {processor.py:186} INFO - Started process (PID=10901) to work on /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:48:03.920+0000] {processor.py:914} INFO - Processing file /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py for tasks to queue
+[2025-11-19T13:48:03.921+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:48:03.921+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:48:03.932+0000] {processor.py:925} INFO - DAG(s) 'medallion_etl_pipeline' retrieved from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:48:03.946+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:48:03.946+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:48:03.964+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:48:03.964+0000] {dag.py:4180} INFO - Setting next_dagrun for medallion_etl_pipeline to 2025-11-19 00:00:00+00:00, run_after=2025-11-20 00:00:00+00:00
+[2025-11-19T13:48:03.982+0000] {processor.py:208} INFO - Processing /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py took 0.068 seconds
+[2025-11-19T13:48:53.009+0000] {processor.py:186} INFO - Started process (PID=10956) to work on /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:48:53.011+0000] {processor.py:914} INFO - Processing file /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py for tasks to queue
+[2025-11-19T13:48:53.012+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:48:53.012+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:48:53.021+0000] {processor.py:925} INFO - DAG(s) 'medallion_etl_pipeline' retrieved from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:48:53.035+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:48:53.034+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:48:53.051+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:48:53.051+0000] {dag.py:4180} INFO - Setting next_dagrun for medallion_etl_pipeline to 2025-11-19 00:00:00+00:00, run_after=2025-11-20 00:00:00+00:00
+[2025-11-19T13:48:53.070+0000] {processor.py:208} INFO - Processing /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py took 0.066 seconds
+[2025-11-19T13:49:47.994+0000] {processor.py:186} INFO - Started process (PID=11021) to work on /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:49:47.996+0000] {processor.py:914} INFO - Processing file /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py for tasks to queue
+[2025-11-19T13:49:47.997+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:49:47.997+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:49:48.007+0000] {processor.py:925} INFO - DAG(s) 'medallion_etl_pipeline' retrieved from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:49:48.021+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:49:48.021+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:49:48.038+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:49:48.037+0000] {dag.py:4180} INFO - Setting next_dagrun for medallion_etl_pipeline to 2025-11-19 00:00:00+00:00, run_after=2025-11-20 00:00:00+00:00
+[2025-11-19T13:49:48.057+0000] {processor.py:208} INFO - Processing /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py took 0.067 seconds
+[2025-11-19T13:50:42.341+0000] {processor.py:186} INFO - Started process (PID=11100) to work on /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:50:42.348+0000] {processor.py:914} INFO - Processing file /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py for tasks to queue
+[2025-11-19T13:50:42.350+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:50:42.350+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:50:42.359+0000] {processor.py:925} INFO - DAG(s) 'medallion_etl_pipeline' retrieved from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:50:42.377+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:50:42.376+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:50:42.394+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:50:42.394+0000] {dag.py:4180} INFO - Setting next_dagrun for medallion_etl_pipeline to 2025-11-19 00:00:00+00:00, run_after=2025-11-20 00:00:00+00:00
+[2025-11-19T13:50:42.414+0000] {processor.py:208} INFO - Processing /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py took 0.076 seconds
+[2025-11-19T13:51:35.457+0000] {processor.py:186} INFO - Started process (PID=11168) to work on /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:51:35.458+0000] {processor.py:914} INFO - Processing file /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py for tasks to queue
+[2025-11-19T13:51:35.460+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:51:35.460+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:51:35.471+0000] {processor.py:925} INFO - DAG(s) 'medallion_etl_pipeline' retrieved from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:51:35.486+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:51:35.486+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:51:35.507+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:51:35.507+0000] {dag.py:4180} INFO - Setting next_dagrun for medallion_etl_pipeline to 2025-11-19 00:00:00+00:00, run_after=2025-11-20 00:00:00+00:00
+[2025-11-19T13:51:35.527+0000] {processor.py:208} INFO - Processing /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py took 0.075 seconds
+[2025-11-19T13:52:26.526+0000] {processor.py:186} INFO - Started process (PID=11587) to work on /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:52:26.533+0000] {processor.py:914} INFO - Processing file /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py for tasks to queue
+[2025-11-19T13:52:26.535+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:52:26.535+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:52:26.545+0000] {processor.py:925} INFO - DAG(s) 'medallion_etl_pipeline' retrieved from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:52:26.564+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:52:26.564+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:52:26.584+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:52:26.584+0000] {dag.py:4180} INFO - Setting next_dagrun for medallion_etl_pipeline to 2025-11-19 00:00:00+00:00, run_after=2025-11-20 00:00:00+00:00
+[2025-11-19T13:52:26.604+0000] {processor.py:208} INFO - Processing /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py took 0.082 seconds
+[2025-11-19T13:53:14.116+0000] {processor.py:186} INFO - Started process (PID=11651) to work on /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:53:14.124+0000] {processor.py:914} INFO - Processing file /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py for tasks to queue
+[2025-11-19T13:53:14.126+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:53:14.126+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:53:14.136+0000] {processor.py:925} INFO - DAG(s) 'medallion_etl_pipeline' retrieved from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:53:14.153+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:53:14.152+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:53:14.186+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:53:14.185+0000] {dag.py:4180} INFO - Setting next_dagrun for medallion_etl_pipeline to 2025-11-19 00:00:00+00:00, run_after=2025-11-20 00:00:00+00:00
+[2025-11-19T13:53:14.210+0000] {processor.py:208} INFO - Processing /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py took 0.101 seconds
+[2025-11-19T13:54:15.481+0000] {processor.py:186} INFO - Started process (PID=11716) to work on /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:54:15.482+0000] {processor.py:914} INFO - Processing file /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py for tasks to queue
+[2025-11-19T13:54:15.483+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:54:15.483+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:54:15.492+0000] {processor.py:925} INFO - DAG(s) 'medallion_etl_pipeline' retrieved from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:54:15.506+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:54:15.506+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:54:15.524+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:54:15.523+0000] {dag.py:4180} INFO - Setting next_dagrun for medallion_etl_pipeline to 2025-11-19 00:00:00+00:00, run_after=2025-11-20 00:00:00+00:00
+[2025-11-19T13:54:15.543+0000] {processor.py:208} INFO - Processing /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py took 0.068 seconds
+[2025-11-19T13:55:09.647+0000] {processor.py:186} INFO - Started process (PID=11776) to work on /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:55:09.648+0000] {processor.py:914} INFO - Processing file /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py for tasks to queue
+[2025-11-19T13:55:09.650+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:55:09.650+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:55:09.661+0000] {processor.py:925} INFO - DAG(s) 'medallion_etl_pipeline' retrieved from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:55:09.676+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:55:09.676+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:55:09.694+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:55:09.693+0000] {dag.py:4180} INFO - Setting next_dagrun for medallion_etl_pipeline to 2025-11-19 00:00:00+00:00, run_after=2025-11-20 00:00:00+00:00
+[2025-11-19T13:55:09.716+0000] {processor.py:208} INFO - Processing /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py took 0.075 seconds
+[2025-11-19T13:56:02.617+0000] {processor.py:186} INFO - Started process (PID=11833) to work on /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:56:02.618+0000] {processor.py:914} INFO - Processing file /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py for tasks to queue
+[2025-11-19T13:56:02.620+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:56:02.620+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:56:02.629+0000] {processor.py:925} INFO - DAG(s) 'medallion_etl_pipeline' retrieved from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:56:02.643+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:56:02.643+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:56:02.659+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:56:02.658+0000] {dag.py:4180} INFO - Setting next_dagrun for medallion_etl_pipeline to 2025-11-19 00:00:00+00:00, run_after=2025-11-20 00:00:00+00:00
+[2025-11-19T13:56:02.677+0000] {processor.py:208} INFO - Processing /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py took 0.065 seconds
+[2025-11-19T13:56:51.893+0000] {processor.py:186} INFO - Started process (PID=11886) to work on /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:56:51.900+0000] {processor.py:914} INFO - Processing file /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py for tasks to queue
+[2025-11-19T13:56:51.902+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:56:51.901+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:56:51.910+0000] {processor.py:925} INFO - DAG(s) 'medallion_etl_pipeline' retrieved from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:56:51.925+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:56:51.925+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:56:51.943+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:56:51.943+0000] {dag.py:4180} INFO - Setting next_dagrun for medallion_etl_pipeline to 2025-11-19 00:00:00+00:00, run_after=2025-11-20 00:00:00+00:00
+[2025-11-19T13:56:51.963+0000] {processor.py:208} INFO - Processing /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py took 0.075 seconds
+[2025-11-19T13:57:43.225+0000] {processor.py:186} INFO - Started process (PID=11943) to work on /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:57:43.226+0000] {processor.py:914} INFO - Processing file /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py for tasks to queue
+[2025-11-19T13:57:43.229+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:57:43.228+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:57:43.237+0000] {processor.py:925} INFO - DAG(s) 'medallion_etl_pipeline' retrieved from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:57:43.250+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:57:43.250+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:57:43.268+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:57:43.268+0000] {dag.py:4180} INFO - Setting next_dagrun for medallion_etl_pipeline to 2025-11-19 00:00:00+00:00, run_after=2025-11-20 00:00:00+00:00
+[2025-11-19T13:57:43.287+0000] {processor.py:208} INFO - Processing /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py took 0.067 seconds
+[2025-11-19T13:58:39.314+0000] {processor.py:186} INFO - Started process (PID=12001) to work on /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:58:39.315+0000] {processor.py:914} INFO - Processing file /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py for tasks to queue
+[2025-11-19T13:58:39.317+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:58:39.317+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:58:39.327+0000] {processor.py:925} INFO - DAG(s) 'medallion_etl_pipeline' retrieved from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:58:39.339+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:58:39.339+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:58:39.357+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:58:39.357+0000] {dag.py:4180} INFO - Setting next_dagrun for medallion_etl_pipeline to 2025-11-19 00:00:00+00:00, run_after=2025-11-20 00:00:00+00:00
+[2025-11-19T13:58:39.374+0000] {processor.py:208} INFO - Processing /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py took 0.063 seconds
+[2025-11-19T13:59:31.998+0000] {processor.py:186} INFO - Started process (PID=12059) to work on /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:59:32.007+0000] {processor.py:914} INFO - Processing file /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py for tasks to queue
+[2025-11-19T13:59:32.009+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:59:32.009+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:59:32.019+0000] {processor.py:925} INFO - DAG(s) 'medallion_etl_pipeline' retrieved from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T13:59:32.036+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:59:32.036+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:59:32.053+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:59:32.053+0000] {dag.py:4180} INFO - Setting next_dagrun for medallion_etl_pipeline to 2025-11-19 00:00:00+00:00, run_after=2025-11-20 00:00:00+00:00
+[2025-11-19T13:59:32.073+0000] {processor.py:208} INFO - Processing /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py took 0.079 seconds
+[2025-11-19T14:00:25.870+0000] {processor.py:186} INFO - Started process (PID=12116) to work on /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T14:00:25.871+0000] {processor.py:914} INFO - Processing file /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py for tasks to queue
+[2025-11-19T14:00:25.873+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:00:25.873+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T14:00:25.885+0000] {processor.py:925} INFO - DAG(s) 'medallion_etl_pipeline' retrieved from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T14:00:25.902+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:00:25.902+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T14:00:25.919+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:00:25.919+0000] {dag.py:4180} INFO - Setting next_dagrun for medallion_etl_pipeline to 2025-11-19 00:00:00+00:00, run_after=2025-11-20 00:00:00+00:00
+[2025-11-19T14:00:25.937+0000] {processor.py:208} INFO - Processing /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py took 0.073 seconds
+[2025-11-19T14:01:19.695+0000] {processor.py:186} INFO - Started process (PID=12172) to work on /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T14:01:19.697+0000] {processor.py:914} INFO - Processing file /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py for tasks to queue
+[2025-11-19T14:01:19.698+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:01:19.698+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T14:01:19.709+0000] {processor.py:925} INFO - DAG(s) 'medallion_etl_pipeline' retrieved from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T14:01:19.724+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:01:19.724+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T14:01:19.740+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:01:19.740+0000] {dag.py:4180} INFO - Setting next_dagrun for medallion_etl_pipeline to 2025-11-19 00:00:00+00:00, run_after=2025-11-20 00:00:00+00:00
+[2025-11-19T14:01:19.759+0000] {processor.py:208} INFO - Processing /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py took 0.067 seconds
+[2025-11-19T14:02:12.132+0000] {processor.py:186} INFO - Started process (PID=12236) to work on /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T14:02:12.139+0000] {processor.py:914} INFO - Processing file /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py for tasks to queue
+[2025-11-19T14:02:12.140+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:02:12.140+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T14:02:12.149+0000] {processor.py:925} INFO - DAG(s) 'medallion_etl_pipeline' retrieved from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T14:02:12.163+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:02:12.162+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T14:02:12.178+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:02:12.178+0000] {dag.py:4180} INFO - Setting next_dagrun for medallion_etl_pipeline to 2025-11-19 00:00:00+00:00, run_after=2025-11-20 00:00:00+00:00
+[2025-11-19T14:02:12.195+0000] {processor.py:208} INFO - Processing /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py took 0.068 seconds
+[2025-11-19T14:03:04.100+0000] {processor.py:186} INFO - Started process (PID=12295) to work on /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T14:03:04.101+0000] {processor.py:914} INFO - Processing file /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py for tasks to queue
+[2025-11-19T14:03:04.103+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:03:04.103+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T14:03:04.112+0000] {processor.py:925} INFO - DAG(s) 'medallion_etl_pipeline' retrieved from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T14:03:04.126+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:03:04.126+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T14:03:04.143+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:03:04.143+0000] {dag.py:4180} INFO - Setting next_dagrun for medallion_etl_pipeline to 2025-11-19 00:00:00+00:00, run_after=2025-11-20 00:00:00+00:00
+[2025-11-19T14:03:04.161+0000] {processor.py:208} INFO - Processing /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py took 0.066 seconds
+[2025-11-19T14:03:56.507+0000] {processor.py:186} INFO - Started process (PID=12360) to work on /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T14:03:56.514+0000] {processor.py:914} INFO - Processing file /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py for tasks to queue
+[2025-11-19T14:03:56.516+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:03:56.516+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T14:03:56.526+0000] {processor.py:925} INFO - DAG(s) 'medallion_etl_pipeline' retrieved from /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py
+[2025-11-19T14:03:56.540+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:03:56.540+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T14:03:56.559+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:03:56.559+0000] {dag.py:4180} INFO - Setting next_dagrun for medallion_etl_pipeline to 2025-11-19 00:00:00+00:00, run_after=2025-11-20 00:00:00+00:00
+[2025-11-19T14:03:56.581+0000] {processor.py:208} INFO - Processing /home/ritesh/ride-hailing/project/airflow/dags/medallion_etl.py took 0.079 seconds

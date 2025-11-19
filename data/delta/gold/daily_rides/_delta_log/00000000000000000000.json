@@ -1,0 +1,3 @@
+{"commitInfo":{"timestamp":1763557016991,"operation":"CREATE TABLE","operationParameters":{"isManaged":"false","description":null,"partitionBy":"[]","properties":"{}"},"isolationLevel":"Serializable","isBlindAppend":true,"operationMetrics":{},"engineInfo":"Apache-Spark/3.5.7 Delta-Lake/3.1.0","txnId":"545a1c63-2652-422c-9b1c-6876c5554d44"}}
+{"metaData":{"id":"08d62b39-f715-44b1-a5a6-5dcce20328c1","format":{"provider":"parquet","options":{}},"schemaString":"{\"type\":\"struct\",\"fields\":[]}","partitionColumns":[],"configuration":{},"createdTime":1763557016845}}
+{"protocol":{"minReaderVersion":1,"minWriterVersion":2}}

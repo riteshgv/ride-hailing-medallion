@@ -1,0 +1,204 @@
+[2025-11-19T13:30:00.104+0000] {processor.py:186} INFO - Started process (PID=8962) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:30:00.104+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-11-19T13:30:00.106+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:30:00.106+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:30:00.116+0000] {processor.py:925} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:30:00.216+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:30:00.216+0000] {override.py:1900} INFO - Created Permission View: can delete on DAG:example_params_trigger_ui
+[2025-11-19T13:30:00.227+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:30:00.227+0000] {override.py:1900} INFO - Created Permission View: can edit on DAG:example_params_trigger_ui
+[2025-11-19T13:30:00.234+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:30:00.234+0000] {override.py:1900} INFO - Created Permission View: can read on DAG:example_params_trigger_ui
+[2025-11-19T13:30:00.245+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:30:00.245+0000] {override.py:1900} INFO - Created Permission View: can create on DAG Run:example_params_trigger_ui
+[2025-11-19T13:30:00.251+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:30:00.251+0000] {override.py:1900} INFO - Created Permission View: can delete on DAG Run:example_params_trigger_ui
+[2025-11-19T13:30:00.259+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:30:00.258+0000] {override.py:1900} INFO - Created Permission View: can read on DAG Run:example_params_trigger_ui
+[2025-11-19T13:30:00.266+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:30:00.265+0000] {override.py:1900} INFO - Created Permission View: menu access on DAG Run:example_params_trigger_ui
+[2025-11-19T13:30:00.266+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:30:00.266+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:30:00.275+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:30:00.274+0000] {dag.py:3262} INFO - Creating ORM DAG for example_params_trigger_ui
+[2025-11-19T13:30:00.275+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:30:00.275+0000] {dag.py:4180} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-11-19T13:30:00.290+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.191 seconds
+[2025-11-19T13:30:57.435+0000] {processor.py:186} INFO - Started process (PID=9051) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:30:57.437+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-11-19T13:30:57.439+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:30:57.439+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:30:57.448+0000] {processor.py:925} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:30:57.472+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:30:57.471+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:30:57.479+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:30:57.479+0000] {dag.py:4180} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-11-19T13:30:57.498+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.067 seconds
+[2025-11-19T13:32:09.503+0000] {processor.py:186} INFO - Started process (PID=9144) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:32:09.510+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-11-19T13:32:09.513+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:32:09.513+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:32:09.525+0000] {processor.py:925} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:32:09.566+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:32:09.565+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:32:09.581+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:32:09.581+0000] {dag.py:4180} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-11-19T13:32:09.605+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.107 seconds
+[2025-11-19T13:34:01.584+0000] {processor.py:186} INFO - Started process (PID=9305) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:34:01.592+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-11-19T13:34:01.595+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:34:01.594+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:34:01.607+0000] {processor.py:925} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:34:01.638+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:34:01.637+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:34:01.649+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:34:01.649+0000] {dag.py:4180} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-11-19T13:34:01.670+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.092 seconds
+[2025-11-19T13:35:17.240+0000] {processor.py:186} INFO - Started process (PID=9389) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:35:17.247+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-11-19T13:35:17.248+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:35:17.248+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:35:17.257+0000] {processor.py:925} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:35:17.284+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:35:17.283+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:35:17.293+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:35:17.293+0000] {dag.py:4180} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-11-19T13:35:17.310+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.074 seconds
+[2025-11-19T13:36:11.816+0000] {processor.py:186} INFO - Started process (PID=9449) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:36:11.817+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-11-19T13:36:11.819+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:36:11.819+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:36:11.828+0000] {processor.py:925} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:36:11.852+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:36:11.852+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:36:11.862+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:36:11.862+0000] {dag.py:4180} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-11-19T13:36:11.879+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.067 seconds
+[2025-11-19T13:37:25.655+0000] {processor.py:186} INFO - Started process (PID=9543) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:37:25.662+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-11-19T13:37:25.663+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:37:25.663+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:37:25.673+0000] {processor.py:925} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:37:25.705+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:37:25.704+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:37:25.716+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:37:25.716+0000] {dag.py:4180} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-11-19T13:37:25.739+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.087 seconds
+[2025-11-19T13:38:37.526+0000] {processor.py:186} INFO - Started process (PID=9625) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:38:37.527+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-11-19T13:38:37.530+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:38:37.529+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:38:37.539+0000] {processor.py:925} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:38:37.567+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:38:37.566+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:38:37.576+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:38:37.576+0000] {dag.py:4180} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-11-19T13:38:37.594+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.072 seconds
+[2025-11-19T13:39:49.571+0000] {processor.py:186} INFO - Started process (PID=9703) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:39:49.578+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-11-19T13:39:49.580+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:39:49.579+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:39:49.594+0000] {processor.py:925} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:39:49.624+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:39:49.624+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:39:49.635+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:39:49.635+0000] {dag.py:4180} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-11-19T13:39:49.653+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.087 seconds
+[2025-11-19T13:41:02.099+0000] {processor.py:186} INFO - Started process (PID=9781) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:41:02.101+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-11-19T13:41:02.103+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:41:02.102+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:41:02.112+0000] {processor.py:925} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:41:02.140+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:41:02.140+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:41:02.149+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:41:02.149+0000] {dag.py:4180} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-11-19T13:41:02.168+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.073 seconds
+[2025-11-19T13:42:38.563+0000] {processor.py:186} INFO - Started process (PID=9916) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:42:38.565+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-11-19T13:42:38.567+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:42:38.566+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:42:38.579+0000] {processor.py:925} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:42:38.612+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:42:38.611+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:42:38.625+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:42:38.625+0000] {dag.py:4180} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-11-19T13:42:38.647+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.089 seconds
+[2025-11-19T13:44:23.279+0000] {processor.py:186} INFO - Started process (PID=10330) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:44:23.281+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-11-19T13:44:23.283+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:44:23.282+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:44:23.292+0000] {processor.py:925} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:44:23.320+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:44:23.320+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:44:23.330+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:44:23.330+0000] {dag.py:4180} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-11-19T13:44:23.347+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.072 seconds
+[2025-11-19T13:45:21.233+0000] {processor.py:186} INFO - Started process (PID=10720) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:45:21.234+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-11-19T13:45:21.236+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:45:21.236+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:45:21.246+0000] {processor.py:925} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:45:21.276+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:45:21.275+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:45:21.287+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:45:21.287+0000] {dag.py:4180} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-11-19T13:45:21.304+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.076 seconds
+[2025-11-19T13:46:17.406+0000] {processor.py:186} INFO - Started process (PID=10782) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:46:17.407+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-11-19T13:46:17.409+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:46:17.409+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:46:17.419+0000] {processor.py:925} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:46:17.449+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:46:17.449+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:46:17.462+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:46:17.462+0000] {dag.py:4180} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-11-19T13:46:17.484+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.083 seconds
+[2025-11-19T13:47:35.356+0000] {processor.py:186} INFO - Started process (PID=10870) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:47:35.357+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-11-19T13:47:35.359+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:47:35.359+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:47:35.369+0000] {processor.py:925} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:47:35.398+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:47:35.398+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:47:35.410+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:47:35.410+0000] {dag.py:4180} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-11-19T13:47:35.431+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.080 seconds
+[2025-11-19T13:48:50.017+0000] {processor.py:186} INFO - Started process (PID=10952) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:48:50.024+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-11-19T13:48:50.025+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:48:50.025+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:48:50.035+0000] {processor.py:925} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:48:50.062+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:48:50.062+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:48:50.072+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:48:50.072+0000] {dag.py:4180} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-11-19T13:48:50.088+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.075 seconds
+[2025-11-19T13:49:45.697+0000] {processor.py:186} INFO - Started process (PID=11019) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:49:45.698+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-11-19T13:49:45.699+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:49:45.699+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:49:45.710+0000] {processor.py:925} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:49:45.738+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:49:45.738+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:49:45.747+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:49:45.747+0000] {dag.py:4180} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-11-19T13:49:45.766+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.074 seconds
+[2025-11-19T13:51:06.601+0000] {processor.py:186} INFO - Started process (PID=11139) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:51:06.608+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-11-19T13:51:06.610+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:51:06.610+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:51:06.618+0000] {processor.py:925} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:51:06.643+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:51:06.643+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:51:06.652+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:51:06.652+0000] {dag.py:4180} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-11-19T13:51:06.668+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.071 seconds
+[2025-11-19T13:52:23.105+0000] {processor.py:186} INFO - Started process (PID=11578) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:52:23.106+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-11-19T13:52:23.108+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:52:23.107+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:52:23.120+0000] {processor.py:925} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:52:23.152+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:52:23.152+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:52:23.164+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:52:23.163+0000] {dag.py:4180} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-11-19T13:52:23.184+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.083 seconds
+[2025-11-19T13:53:37.104+0000] {processor.py:186} INFO - Started process (PID=11674) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:53:37.131+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-11-19T13:53:37.227+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:53:37.217+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:53:37.387+0000] {processor.py:925} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:53:37.559+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:53:37.558+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:53:37.651+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:53:37.650+0000] {dag.py:4180} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-11-19T13:53:37.850+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 1.010 seconds
+[2025-11-19T13:54:38.293+0000] {processor.py:186} INFO - Started process (PID=11741) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:54:38.294+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-11-19T13:54:38.296+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:54:38.295+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:54:38.306+0000] {processor.py:925} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:54:38.335+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:54:38.335+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:54:38.345+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:54:38.345+0000] {dag.py:4180} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-11-19T13:54:38.365+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.076 seconds
+[2025-11-19T13:55:33.588+0000] {processor.py:186} INFO - Started process (PID=11800) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:55:33.589+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-11-19T13:55:33.591+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:55:33.590+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:55:33.601+0000] {processor.py:925} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:55:33.628+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:55:33.628+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:55:33.637+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:55:33.637+0000] {dag.py:4180} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-11-19T13:55:33.653+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.069 seconds
+[2025-11-19T13:56:49.040+0000] {processor.py:186} INFO - Started process (PID=11883) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:56:49.048+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-11-19T13:56:49.050+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:56:49.050+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:56:49.059+0000] {processor.py:925} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:56:49.085+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:56:49.085+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:56:49.095+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:56:49.095+0000] {dag.py:4180} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-11-19T13:56:49.112+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.076 seconds
+[2025-11-19T13:58:08.366+0000] {processor.py:186} INFO - Started process (PID=11970) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:58:08.374+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-11-19T13:58:08.376+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:58:08.375+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:58:08.386+0000] {processor.py:925} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:58:08.421+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:58:08.421+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:58:08.433+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:58:08.433+0000] {dag.py:4180} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-11-19T13:58:08.457+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.097 seconds
+[2025-11-19T13:59:05.155+0000] {processor.py:186} INFO - Started process (PID=12031) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:59:05.156+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-11-19T13:59:05.158+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:59:05.158+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:59:05.168+0000] {processor.py:925} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T13:59:05.194+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:59:05.194+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:59:05.202+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:59:05.202+0000] {dag.py:4180} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-11-19T13:59:05.220+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.069 seconds
+[2025-11-19T14:00:24.718+0000] {processor.py:186} INFO - Started process (PID=12115) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T14:00:24.719+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-11-19T14:00:24.721+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:00:24.720+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T14:00:24.730+0000] {processor.py:925} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T14:00:24.756+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:00:24.755+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T14:00:24.766+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:00:24.766+0000] {dag.py:4180} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-11-19T14:00:24.784+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.071 seconds
+[2025-11-19T14:01:45.126+0000] {processor.py:186} INFO - Started process (PID=12203) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T14:01:45.133+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-11-19T14:01:45.135+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:01:45.135+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T14:01:45.144+0000] {processor.py:925} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T14:01:45.175+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:01:45.175+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T14:01:45.187+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:01:45.187+0000] {dag.py:4180} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-11-19T14:01:45.230+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.109 seconds
+[2025-11-19T14:03:02.955+0000] {processor.py:186} INFO - Started process (PID=12294) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T14:03:02.957+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-11-19T14:03:02.959+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:03:02.958+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T14:03:02.968+0000] {processor.py:925} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-11-19T14:03:02.998+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:03:02.998+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T14:03:03.011+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:03:03.011+0000] {dag.py:4180} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-11-19T14:03:03.031+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.079 seconds

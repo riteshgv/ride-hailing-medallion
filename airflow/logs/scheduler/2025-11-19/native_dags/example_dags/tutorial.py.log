@@ -1,0 +1,302 @@
+[2025-11-19T13:29:06.938+0000] {processor.py:186} INFO - Started process (PID=8855) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:29:06.939+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:29:06.940+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:06.940+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:29:06.948+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:29:07.041+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:07.040+0000] {override.py:1900} INFO - Created Permission View: can delete on DAG:tutorial
+[2025-11-19T13:29:07.054+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:07.054+0000] {override.py:1900} INFO - Created Permission View: can edit on DAG:tutorial
+[2025-11-19T13:29:07.062+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:07.062+0000] {override.py:1900} INFO - Created Permission View: can read on DAG:tutorial
+[2025-11-19T13:29:07.075+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:07.075+0000] {override.py:1900} INFO - Created Permission View: can create on DAG Run:tutorial
+[2025-11-19T13:29:07.083+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:07.083+0000] {override.py:1900} INFO - Created Permission View: can delete on DAG Run:tutorial
+[2025-11-19T13:29:07.091+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:07.091+0000] {override.py:1900} INFO - Created Permission View: can read on DAG Run:tutorial
+[2025-11-19T13:29:07.099+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:07.099+0000] {override.py:1900} INFO - Created Permission View: menu access on DAG Run:tutorial
+[2025-11-19T13:29:07.100+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:07.099+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:29:07.109+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:07.109+0000] {dag.py:3262} INFO - Creating ORM DAG for tutorial
+[2025-11-19T13:29:07.117+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:07.117+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:29:07.135+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.202 seconds
+[2025-11-19T13:30:11.843+0000] {processor.py:186} INFO - Started process (PID=8980) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:30:11.850+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:30:11.851+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:30:11.851+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:30:11.859+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:30:11.875+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:30:11.874+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:30:11.890+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:30:11.890+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:30:11.906+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.068 seconds
+[2025-11-19T13:31:05.960+0000] {processor.py:186} INFO - Started process (PID=9065) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:31:05.962+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:31:05.963+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:31:05.963+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:31:05.970+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:31:05.983+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:31:05.983+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:31:05.998+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:31:05.998+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:31:06.015+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.058 seconds
+[2025-11-19T13:31:56.412+0000] {processor.py:186} INFO - Started process (PID=9126) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:31:56.418+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:31:56.422+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:31:56.421+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:31:56.434+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:31:56.460+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:31:56.460+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:31:56.487+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:31:56.487+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:31:56.518+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.113 seconds
+[2025-11-19T13:32:45.683+0000] {processor.py:186} INFO - Started process (PID=9192) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:32:45.685+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:32:45.688+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:32:45.688+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:32:45.697+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:32:45.715+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:32:45.715+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:32:45.737+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:32:45.737+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:32:45.759+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.082 seconds
+[2025-11-19T13:32:46.031+0000] {processor.py:186} INFO - Started process (PID=9193) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:32:46.033+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:32:46.035+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:32:46.035+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:32:46.046+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:32:46.071+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:32:46.071+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:32:46.095+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:32:46.095+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:32:46.120+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.094 seconds
+[2025-11-19T13:33:13.675+0000] {processor.py:186} INFO - Started process (PID=9226) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:33:13.682+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:33:13.684+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:33:13.683+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:33:13.691+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:33:13.708+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:33:13.708+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:33:13.723+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:33:13.723+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:33:13.742+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.071 seconds
+[2025-11-19T13:34:10.864+0000] {processor.py:186} INFO - Started process (PID=9316) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:34:10.865+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:34:10.867+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:34:10.867+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:34:10.876+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:34:10.893+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:34:10.893+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:34:10.917+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:34:10.917+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:34:10.942+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.083 seconds
+[2025-11-19T13:35:01.220+0000] {processor.py:186} INFO - Started process (PID=9371) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:35:01.221+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:35:01.223+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:35:01.223+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:35:01.233+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:35:01.249+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:35:01.249+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:35:01.273+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:35:01.273+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:35:01.296+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.081 seconds
+[2025-11-19T13:35:52.440+0000] {processor.py:186} INFO - Started process (PID=9428) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:35:52.441+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:35:52.444+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:35:52.444+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:35:52.454+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:35:52.471+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:35:52.471+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:35:52.489+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:35:52.489+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:35:52.510+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.074 seconds
+[2025-11-19T13:36:44.708+0000] {processor.py:186} INFO - Started process (PID=9484) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:36:44.715+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:36:44.716+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:36:44.716+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:36:44.723+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:36:44.735+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:36:44.735+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:36:44.751+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:36:44.750+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:36:44.767+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.065 seconds
+[2025-11-19T13:37:32.040+0000] {processor.py:186} INFO - Started process (PID=9549) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:37:32.047+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:37:32.050+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:37:32.049+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:37:32.057+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:37:32.072+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:37:32.072+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:37:32.088+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:37:32.087+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:37:32.106+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.070 seconds
+[2025-11-19T13:38:20.410+0000] {processor.py:186} INFO - Started process (PID=9604) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:38:20.412+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:38:20.416+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:38:20.415+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:38:20.426+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:38:20.441+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:38:20.440+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:38:20.456+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:38:20.455+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:38:20.474+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.069 seconds
+[2025-11-19T13:39:05.520+0000] {processor.py:186} INFO - Started process (PID=9655) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:39:05.522+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:39:05.523+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:39:05.523+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:39:05.532+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:39:05.547+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:39:05.546+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:39:05.562+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:39:05.562+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:39:05.579+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.063 seconds
+[2025-11-19T13:39:55.857+0000] {processor.py:186} INFO - Started process (PID=9709) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:39:55.858+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:39:55.861+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:39:55.860+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:39:55.870+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:39:55.892+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:39:55.892+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:39:55.914+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:39:55.914+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:39:55.940+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.088 seconds
+[2025-11-19T13:40:43.840+0000] {processor.py:186} INFO - Started process (PID=9762) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:40:43.841+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:40:43.843+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:40:43.843+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:40:43.850+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:40:43.869+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:40:43.868+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:40:43.886+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:40:43.886+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:40:43.904+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.071 seconds
+[2025-11-19T13:41:25.041+0000] {processor.py:186} INFO - Started process (PID=9814) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:41:25.043+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:41:25.047+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:41:25.046+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:41:25.060+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:41:25.091+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:41:25.090+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:41:25.115+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:41:25.115+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:41:25.152+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.118 seconds
+[2025-11-19T13:42:57.758+0000] {processor.py:186} INFO - Started process (PID=10031) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:42:57.759+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:42:57.761+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:42:57.761+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:42:57.768+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:42:57.780+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:42:57.780+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:42:57.796+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:42:57.795+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:42:57.812+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.058 seconds
+[2025-11-19T13:44:01.456+0000] {processor.py:186} INFO - Started process (PID=10306) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:44:01.457+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:44:01.459+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:44:01.459+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:44:01.466+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:44:01.478+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:44:01.478+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:44:01.496+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:44:01.496+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:44:01.515+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.063 seconds
+[2025-11-19T13:44:59.715+0000] {processor.py:186} INFO - Started process (PID=10383) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:44:59.717+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:44:59.721+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:44:59.721+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:44:59.733+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:44:59.753+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:44:59.753+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:44:59.780+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:44:59.779+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:44:59.812+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.104 seconds
+[2025-11-19T13:45:54.400+0000] {processor.py:186} INFO - Started process (PID=10755) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:45:54.407+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:45:54.409+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:45:54.409+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:45:54.416+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:45:54.429+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:45:54.429+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:45:54.446+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:45:54.446+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:45:54.464+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.069 seconds
+[2025-11-19T13:46:46.540+0000] {processor.py:186} INFO - Started process (PID=10816) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:46:46.542+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:46:46.545+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:46:46.545+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:46:46.555+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:46:46.572+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:46:46.572+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:46:46.590+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:46:46.590+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:46:46.612+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.077 seconds
+[2025-11-19T13:47:39.352+0000] {processor.py:186} INFO - Started process (PID=10874) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:47:39.354+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:47:39.355+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:47:39.355+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:47:39.362+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:47:39.374+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:47:39.374+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:47:39.389+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:47:39.389+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:47:39.406+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.057 seconds
+[2025-11-19T13:48:28.479+0000] {processor.py:186} INFO - Started process (PID=10930) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:48:28.486+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:48:28.488+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:48:28.488+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:48:28.496+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:48:28.508+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:48:28.507+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:48:28.525+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:48:28.525+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:48:28.545+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.071 seconds
+[2025-11-19T13:49:20.526+0000] {processor.py:186} INFO - Started process (PID=10993) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:49:20.527+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:49:20.529+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:49:20.528+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:49:20.536+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:49:20.549+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:49:20.548+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:49:20.565+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:49:20.565+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:49:20.584+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.062 seconds
+[2025-11-19T13:50:15.857+0000] {processor.py:186} INFO - Started process (PID=11058) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:50:15.859+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:50:15.862+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:50:15.861+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:50:15.871+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:50:15.889+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:50:15.889+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:50:15.911+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:50:15.910+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:50:15.934+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.082 seconds
+[2025-11-19T13:51:09.910+0000] {processor.py:186} INFO - Started process (PID=11143) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:51:09.917+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:51:09.920+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:51:09.919+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:51:09.928+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:51:09.951+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:51:09.951+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:51:09.970+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:51:09.970+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:51:09.994+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.089 seconds
+[2025-11-19T13:52:02.047+0000] {processor.py:186} INFO - Started process (PID=11545) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:52:02.054+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:52:02.056+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:52:02.056+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:52:02.063+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:52:02.078+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:52:02.077+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:52:02.093+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:52:02.093+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:52:02.112+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.070 seconds
+[2025-11-19T13:52:51.922+0000] {processor.py:186} INFO - Started process (PID=11624) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:52:51.930+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:52:51.932+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:52:51.931+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:52:51.938+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:52:51.951+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:52:51.951+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:52:51.968+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:52:51.967+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:52:51.986+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.068 seconds
+[2025-11-19T13:53:44.183+0000] {processor.py:186} INFO - Started process (PID=11678) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:53:44.185+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:53:44.188+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:53:44.188+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:53:44.202+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:53:44.229+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:53:44.228+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:53:44.416+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:53:44.415+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:53:44.671+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.496 seconds
+[2025-11-19T13:54:19.927+0000] {processor.py:186} INFO - Started process (PID=11722) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:54:19.933+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:54:19.935+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:54:19.935+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:54:19.944+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:54:19.957+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:54:19.957+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:54:19.972+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:54:19.972+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:54:19.992+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.069 seconds
+[2025-11-19T13:55:16.154+0000] {processor.py:186} INFO - Started process (PID=11782) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:55:16.155+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:55:16.157+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:55:16.156+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:55:16.166+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:55:16.180+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:55:16.180+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:55:16.196+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:55:16.196+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:55:16.216+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.067 seconds
+[2025-11-19T13:56:08.894+0000] {processor.py:186} INFO - Started process (PID=11839) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:56:08.895+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:56:08.897+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:56:08.896+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:56:08.903+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:56:08.915+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:56:08.914+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:56:08.929+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:56:08.929+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:56:08.949+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.059 seconds
+[2025-11-19T13:56:57.589+0000] {processor.py:186} INFO - Started process (PID=11894) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:56:57.596+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:56:57.598+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:56:57.597+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:56:57.604+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:56:57.616+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:56:57.616+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:56:57.632+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:56:57.632+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:56:57.665+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.080 seconds
+[2025-11-19T13:57:48.834+0000] {processor.py:186} INFO - Started process (PID=11949) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:57:48.835+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:57:48.837+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:57:48.837+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:57:48.847+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:57:48.863+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:57:48.863+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:57:48.881+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:57:48.881+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:57:48.903+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.074 seconds
+[2025-11-19T13:58:45.470+0000] {processor.py:186} INFO - Started process (PID=12007) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:58:45.472+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:58:45.473+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:58:45.473+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:58:45.481+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:58:45.500+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:58:45.500+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:58:45.521+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:58:45.520+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:58:45.554+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.089 seconds
+[2025-11-19T13:59:37.742+0000] {processor.py:186} INFO - Started process (PID=12065) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:59:37.748+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T13:59:37.751+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:59:37.750+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:59:37.757+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T13:59:37.770+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:59:37.769+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:59:37.784+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:59:37.784+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T13:59:37.802+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.065 seconds
+[2025-11-19T14:00:31.277+0000] {processor.py:186} INFO - Started process (PID=12122) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T14:00:31.278+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T14:00:31.280+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:00:31.280+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T14:00:31.288+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T14:00:31.303+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:00:31.302+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T14:00:31.320+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:00:31.320+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T14:00:31.341+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.069 seconds
+[2025-11-19T14:01:26.459+0000] {processor.py:186} INFO - Started process (PID=12180) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T14:01:26.461+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T14:01:26.463+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:01:26.463+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T14:01:26.470+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T14:01:26.483+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:01:26.483+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T14:01:26.497+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:01:26.497+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T14:01:26.516+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.061 seconds
+[2025-11-19T14:02:17.264+0000] {processor.py:186} INFO - Started process (PID=12245) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T14:02:17.269+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T14:02:17.271+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:02:17.270+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T14:02:17.278+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T14:02:17.290+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:02:17.290+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T14:02:17.305+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:02:17.305+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T14:02:17.322+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.062 seconds
+[2025-11-19T14:03:10.500+0000] {processor.py:186} INFO - Started process (PID=12301) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T14:03:10.502+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T14:03:10.504+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:03:10.504+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T14:03:10.514+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T14:03:10.532+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:03:10.532+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T14:03:10.554+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:03:10.554+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T14:03:10.579+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.084 seconds
+[2025-11-19T14:04:02.395+0000] {processor.py:186} INFO - Started process (PID=12369) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T14:04:02.402+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-11-19T14:04:02.404+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:04:02.404+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T14:04:02.411+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2025-11-19T14:04:02.424+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:04:02.423+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T14:04:02.439+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:04:02.439+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-11-18 00:00:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-19T14:04:02.456+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.066 seconds

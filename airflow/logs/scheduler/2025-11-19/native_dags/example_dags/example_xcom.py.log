@@ -1,0 +1,295 @@
+[2025-11-19T13:29:13.327+0000] {processor.py:186} INFO - Started process (PID=8860) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:29:13.328+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:29:13.330+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:13.329+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:29:13.338+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:29:13.430+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:13.430+0000] {override.py:1900} INFO - Created Permission View: can delete on DAG:example_xcom
+[2025-11-19T13:29:13.442+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:13.441+0000] {override.py:1900} INFO - Created Permission View: can edit on DAG:example_xcom
+[2025-11-19T13:29:13.449+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:13.449+0000] {override.py:1900} INFO - Created Permission View: can read on DAG:example_xcom
+[2025-11-19T13:29:13.460+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:13.460+0000] {override.py:1900} INFO - Created Permission View: can create on DAG Run:example_xcom
+[2025-11-19T13:29:13.468+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:13.468+0000] {override.py:1900} INFO - Created Permission View: can delete on DAG Run:example_xcom
+[2025-11-19T13:29:13.476+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:13.475+0000] {override.py:1900} INFO - Created Permission View: can read on DAG Run:example_xcom
+[2025-11-19T13:29:13.483+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:13.483+0000] {override.py:1900} INFO - Created Permission View: menu access on DAG Run:example_xcom
+[2025-11-19T13:29:13.483+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:13.483+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:29:13.493+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:13.493+0000] {dag.py:3262} INFO - Creating ORM DAG for example_xcom
+[2025-11-19T13:29:13.502+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:13.502+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:29:13.525+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.203 seconds
+[2025-11-19T13:30:16.839+0000] {processor.py:186} INFO - Started process (PID=8989) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:30:16.847+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:30:16.848+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:30:16.848+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:30:16.856+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:30:16.871+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:30:16.871+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:30:16.890+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:30:16.890+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:30:16.916+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.082 seconds
+[2025-11-19T13:31:10.967+0000] {processor.py:186} INFO - Started process (PID=9070) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:31:10.974+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:31:10.976+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:31:10.976+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:31:10.987+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:31:11.006+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:31:11.006+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:31:11.021+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:31:11.021+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:31:11.037+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.075 seconds
+[2025-11-19T13:31:59.895+0000] {processor.py:186} INFO - Started process (PID=9131) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:31:59.902+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:31:59.904+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:31:59.903+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:31:59.912+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:31:59.926+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:31:59.926+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:31:59.941+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:31:59.941+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:31:59.959+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.068 seconds
+[2025-11-19T13:32:50.793+0000] {processor.py:186} INFO - Started process (PID=9202) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:32:50.799+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:32:50.801+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:32:50.800+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:32:50.808+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:32:50.823+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:32:50.823+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:32:50.838+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:32:50.838+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:32:50.854+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.066 seconds
+[2025-11-19T13:32:51.141+0000] {processor.py:186} INFO - Started process (PID=9203) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:32:51.142+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:32:51.143+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:32:51.143+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:32:51.152+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:32:51.171+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:32:51.171+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:32:51.186+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:32:51.186+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:32:51.203+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.067 seconds
+[2025-11-19T13:33:18.797+0000] {processor.py:186} INFO - Started process (PID=9234) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:33:18.798+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:33:18.801+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:33:18.801+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:33:18.812+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:33:18.835+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:33:18.835+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:33:18.858+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:33:18.858+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:33:18.879+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.089 seconds
+[2025-11-19T13:34:15.228+0000] {processor.py:186} INFO - Started process (PID=9321) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:34:15.230+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:34:15.231+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:34:15.231+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:34:15.238+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:34:15.253+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:34:15.253+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:34:15.269+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:34:15.269+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:34:15.286+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.061 seconds
+[2025-11-19T13:35:05.946+0000] {processor.py:186} INFO - Started process (PID=9376) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:35:05.948+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:35:05.950+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:35:05.949+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:35:05.958+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:35:05.972+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:35:05.972+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:35:05.989+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:35:05.988+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:35:06.008+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.067 seconds
+[2025-11-19T13:35:57.251+0000] {processor.py:186} INFO - Started process (PID=9433) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:35:57.258+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:35:57.260+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:35:57.259+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:35:57.267+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:35:57.280+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:35:57.280+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:35:57.293+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:35:57.293+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:35:57.311+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.063 seconds
+[2025-11-19T13:36:49.703+0000] {processor.py:186} INFO - Started process (PID=9503) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:36:49.710+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:36:49.712+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:36:49.712+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:36:49.719+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:36:49.733+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:36:49.733+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:36:49.747+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:36:49.747+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:36:49.772+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.073 seconds
+[2025-11-19T13:37:36.793+0000] {processor.py:186} INFO - Started process (PID=9554) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:37:36.794+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:37:36.796+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:37:36.796+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:37:36.804+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:37:36.818+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:37:36.818+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:37:36.832+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:37:36.832+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:37:36.850+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.061 seconds
+[2025-11-19T13:38:25.555+0000] {processor.py:186} INFO - Started process (PID=9609) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:38:25.556+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:38:25.559+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:38:25.558+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:38:25.569+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:38:25.587+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:38:25.587+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:38:25.605+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:38:25.605+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:38:25.627+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.077 seconds
+[2025-11-19T13:39:10.659+0000] {processor.py:186} INFO - Started process (PID=9660) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:39:10.666+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:39:10.669+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:39:10.668+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:39:10.676+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:39:10.692+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:39:10.691+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:39:10.707+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:39:10.707+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:39:10.726+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.071 seconds
+[2025-11-19T13:40:00.885+0000] {processor.py:186} INFO - Started process (PID=9714) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:40:00.886+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:40:00.888+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:40:00.887+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:40:00.896+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:40:00.914+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:40:00.914+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:40:00.934+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:40:00.933+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:40:00.953+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.073 seconds
+[2025-11-19T13:40:48.873+0000] {processor.py:186} INFO - Started process (PID=9767) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:40:48.875+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:40:48.877+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:40:48.876+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:40:48.884+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:40:48.902+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:40:48.902+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:40:48.919+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:40:48.919+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:40:48.941+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.075 seconds
+[2025-11-19T13:41:36.905+0000] {processor.py:186} INFO - Started process (PID=9823) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:41:36.907+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:41:36.910+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:41:36.909+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:41:36.925+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:41:36.960+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:41:36.960+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:41:36.986+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:41:36.985+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:41:37.019+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.121 seconds
+[2025-11-19T13:43:02.711+0000] {processor.py:186} INFO - Started process (PID=10036) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:43:02.713+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:43:02.714+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:43:02.714+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:43:02.724+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:43:02.739+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:43:02.739+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:43:02.757+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:43:02.757+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:43:02.776+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.070 seconds
+[2025-11-19T13:44:06.706+0000] {processor.py:186} INFO - Started process (PID=10311) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:44:06.707+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:44:06.708+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:44:06.708+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:44:06.718+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:44:06.733+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:44:06.733+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:44:06.749+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:44:06.748+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:44:06.766+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.064 seconds
+[2025-11-19T13:45:04.858+0000] {processor.py:186} INFO - Started process (PID=10411) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:45:04.860+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:45:04.864+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:45:04.863+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:45:04.879+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:45:04.906+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:45:04.906+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:45:04.931+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:45:04.931+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:45:04.966+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.116 seconds
+[2025-11-19T13:45:59.544+0000] {processor.py:186} INFO - Started process (PID=10760) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:45:59.551+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:45:59.553+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:45:59.553+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:45:59.561+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:45:59.575+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:45:59.574+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:45:59.589+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:45:59.589+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:45:59.607+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.068 seconds
+[2025-11-19T13:46:51.392+0000] {processor.py:186} INFO - Started process (PID=10822) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:46:51.400+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:46:51.402+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:46:51.402+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:46:51.412+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:46:51.431+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:46:51.431+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:46:51.453+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:46:51.453+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:46:51.479+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.093 seconds
+[2025-11-19T13:47:43.204+0000] {processor.py:186} INFO - Started process (PID=10879) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:47:43.211+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:47:43.213+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:47:43.212+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:47:43.222+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:47:43.237+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:47:43.236+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:47:43.252+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:47:43.252+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:47:43.270+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.071 seconds
+[2025-11-19T13:48:32.723+0000] {processor.py:186} INFO - Started process (PID=10935) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:48:32.725+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:48:32.727+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:48:32.727+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:48:32.737+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:48:32.755+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:48:32.755+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:48:32.778+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:48:32.777+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:48:32.804+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.087 seconds
+[2025-11-19T13:49:25.456+0000] {processor.py:186} INFO - Started process (PID=10998) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:49:25.457+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:49:25.459+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:49:25.458+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:49:25.469+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:49:25.484+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:49:25.484+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:49:25.502+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:49:25.501+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:49:25.521+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.069 seconds
+[2025-11-19T13:50:20.233+0000] {processor.py:186} INFO - Started process (PID=11063) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:50:20.233+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:50:20.235+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:50:20.235+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:50:20.243+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:50:20.258+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:50:20.258+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:50:20.277+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:50:20.277+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:50:20.300+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.071 seconds
+[2025-11-19T13:51:14.747+0000] {processor.py:186} INFO - Started process (PID=11148) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:51:14.750+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:51:14.752+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:51:14.752+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:51:14.760+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:51:14.774+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:51:14.774+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:51:14.789+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:51:14.788+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:51:14.809+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.068 seconds
+[2025-11-19T13:52:06.637+0000] {processor.py:186} INFO - Started process (PID=11550) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:52:06.644+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:52:06.645+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:52:06.645+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:52:06.654+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:52:06.669+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:52:06.668+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:52:06.683+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:52:06.683+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:52:06.700+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.067 seconds
+[2025-11-19T13:52:57.059+0000] {processor.py:186} INFO - Started process (PID=11629) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:52:57.060+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:52:57.062+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:52:57.061+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:52:57.070+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:52:57.083+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:52:57.083+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:52:57.098+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:52:57.098+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:52:57.116+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.062 seconds
+[2025-11-19T13:53:50.050+0000] {processor.py:186} INFO - Started process (PID=11683) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:53:50.053+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:53:50.058+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:53:50.057+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:53:50.076+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:53:50.109+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:53:50.109+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:53:50.148+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:53:50.148+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:53:50.317+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.280 seconds
+[2025-11-19T13:54:47.890+0000] {processor.py:186} INFO - Started process (PID=11750) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:54:47.891+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:54:47.894+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:54:47.893+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:54:47.901+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:54:47.915+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:54:47.915+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:54:47.929+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:54:47.929+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:54:47.947+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.061 seconds
+[2025-11-19T13:55:40.541+0000] {processor.py:186} INFO - Started process (PID=11807) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:55:40.542+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:55:40.544+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:55:40.543+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:55:40.556+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:55:40.571+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:55:40.571+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:55:40.588+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:55:40.588+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:55:40.613+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.077 seconds
+[2025-11-19T13:56:30.146+0000] {processor.py:186} INFO - Started process (PID=11863) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:56:30.153+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:56:30.155+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:56:30.154+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:56:30.162+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:56:30.174+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:56:30.174+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:56:30.188+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:56:30.188+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:56:30.204+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.062 seconds
+[2025-11-19T13:57:20.927+0000] {processor.py:186} INFO - Started process (PID=11919) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:57:20.929+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:57:20.932+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:57:20.932+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:57:20.947+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:57:20.979+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:57:20.979+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:57:21.016+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:57:21.015+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:57:21.053+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.136 seconds
+[2025-11-19T13:58:15.113+0000] {processor.py:186} INFO - Started process (PID=11977) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:58:15.115+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:58:15.116+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:58:15.116+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:58:15.124+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:58:15.137+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:58:15.137+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:58:15.170+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:58:15.169+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:58:15.198+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.089 seconds
+[2025-11-19T13:59:09.111+0000] {processor.py:186} INFO - Started process (PID=12036) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:59:09.118+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T13:59:09.120+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:59:09.120+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:59:09.128+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T13:59:09.141+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:59:09.141+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:59:09.158+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:59:09.158+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T13:59:09.179+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.072 seconds
+[2025-11-19T14:00:02.774+0000] {processor.py:186} INFO - Started process (PID=12091) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T14:00:02.775+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T14:00:02.777+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:00:02.777+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T14:00:02.786+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T14:00:02.799+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:00:02.798+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T14:00:02.824+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:00:02.824+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T14:00:02.852+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.083 seconds
+[2025-11-19T14:00:56.319+0000] {processor.py:186} INFO - Started process (PID=12148) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T14:00:56.321+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T14:00:56.323+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:00:56.323+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T14:00:56.330+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T14:00:56.343+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:00:56.343+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T14:00:56.359+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:00:56.358+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T14:00:56.377+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.062 seconds
+[2025-11-19T14:01:49.397+0000] {processor.py:186} INFO - Started process (PID=12208) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T14:01:49.403+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T14:01:49.405+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:01:49.405+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T14:01:49.414+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T14:01:49.431+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:01:49.430+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T14:01:49.447+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:01:49.447+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T14:01:49.480+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.088 seconds
+[2025-11-19T14:02:41.827+0000] {processor.py:186} INFO - Started process (PID=12272) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T14:02:41.828+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T14:02:41.830+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:02:41.830+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T14:02:41.838+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T14:02:41.853+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:02:41.852+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T14:02:41.868+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:02:41.867+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T14:02:41.888+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.065 seconds
+[2025-11-19T14:03:35.396+0000] {processor.py:186} INFO - Started process (PID=12329) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T14:03:35.397+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-11-19T14:03:35.398+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:03:35.398+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T14:03:35.406+0000] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-11-19T14:03:35.419+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:03:35.419+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T14:03:35.434+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:03:35.434+0000] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-11-19T14:03:35.452+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.060 seconds

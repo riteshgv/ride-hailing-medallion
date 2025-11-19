@@ -1,0 +1,29 @@
+[2025-11-19T13:33:31.795+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-11-19T13:33:31.802+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: test_airflow_setup.print_hello manual__2025-11-19T13:33:27.233484+00:00 [queued]>
+[2025-11-19T13:33:31.806+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: test_airflow_setup.print_hello manual__2025-11-19T13:33:27.233484+00:00 [queued]>
+[2025-11-19T13:33:31.806+0000] {taskinstance.py:2865} INFO - Starting attempt 1 of 1
+[2025-11-19T13:33:31.818+0000] {taskinstance.py:2888} INFO - Executing <Task(BashOperator): print_hello> on 2025-11-19 13:33:27.233484+00:00
+[2025-11-19T13:33:31.821+0000] {standard_task_runner.py:72} INFO - Started process 9249 to run task
+[2025-11-19T13:33:31.824+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'test_airflow_setup', 'print_hello', 'manual__2025-11-19T13:33:27.233484+00:00', '--job-id', '4', '--raw', '--subdir', 'DAGS_FOLDER/test_dag.py', '--cfg-path', '/tmp/tmp8dvbmqur']
+[2025-11-19T13:33:31.825+0000] {standard_task_runner.py:105} INFO - Job 4: Subtask print_hello
+[2025-11-19T13:33:31.861+0000] {task_command.py:467} INFO - Running <TaskInstance: test_airflow_setup.print_hello manual__2025-11-19T13:33:27.233484+00:00 [running]> on host AdvikLaptop.localdomain
+[2025-11-19T13:33:31.910+0000] {taskinstance.py:3131} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='test_airflow_setup' AIRFLOW_CTX_TASK_ID='print_hello' AIRFLOW_CTX_EXECUTION_DATE='2025-11-19T13:33:27.233484+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-11-19T13:33:27.233484+00:00'
+[2025-11-19T13:33:31.911+0000] {logging_mixin.py:190} INFO - Task instance is in running state
+[2025-11-19T13:33:31.911+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2025-11-19T13:33:31.911+0000] {logging_mixin.py:190} INFO - Current task name:print_hello state:running start_date:2025-11-19 13:33:31.802565+00:00
+[2025-11-19T13:33:31.911+0000] {logging_mixin.py:190} INFO - Dag name:test_airflow_setup and current dag run status:running
+[2025-11-19T13:33:31.911+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-11-19T13:33:31.912+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2025-11-19T13:33:31.913+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', "echo 'Airflow is working successfully!'"]
+[2025-11-19T13:33:31.919+0000] {subprocess.py:86} INFO - Output:
+[2025-11-19T13:33:31.921+0000] {subprocess.py:93} INFO - Airflow is working successfully!
+[2025-11-19T13:33:31.921+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2025-11-19T13:33:31.937+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-11-19T13:33:31.938+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=test_airflow_setup, task_id=print_hello, run_id=manual__2025-11-19T13:33:27.233484+00:00, execution_date=20251119T133327, start_date=20251119T133331, end_date=20251119T133331
+[2025-11-19T13:33:31.947+0000] {logging_mixin.py:190} INFO - Task instance in success state
+[2025-11-19T13:33:31.947+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2025-11-19T13:33:31.947+0000] {logging_mixin.py:190} INFO - Dag name:test_airflow_setup queued_at:2025-11-19 13:33:27.256355+00:00
+[2025-11-19T13:33:31.947+0000] {logging_mixin.py:190} INFO - Task hostname:AdvikLaptop.localdomain operator:BashOperator
+[2025-11-19T13:33:31.965+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-11-19T13:33:31.972+0000] {taskinstance.py:3900} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-11-19T13:33:31.973+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

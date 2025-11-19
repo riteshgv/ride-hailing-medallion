@@ -1,0 +1,281 @@
+[2025-11-19T13:29:28.383+0000] {processor.py:186} INFO - Started process (PID=8891) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:29:28.384+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:29:28.386+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:28.385+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:29:28.396+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:29:28.012+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:28.012+0000] {override.py:1900} INFO - Created Permission View: can delete on DAG:example_sla_dag
+[2025-11-19T13:29:28.023+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:28.023+0000] {override.py:1900} INFO - Created Permission View: can edit on DAG:example_sla_dag
+[2025-11-19T13:29:28.030+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:28.030+0000] {override.py:1900} INFO - Created Permission View: can read on DAG:example_sla_dag
+[2025-11-19T13:29:28.043+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:28.043+0000] {override.py:1900} INFO - Created Permission View: can create on DAG Run:example_sla_dag
+[2025-11-19T13:29:28.051+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:28.051+0000] {override.py:1900} INFO - Created Permission View: can delete on DAG Run:example_sla_dag
+[2025-11-19T13:29:28.059+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:28.059+0000] {override.py:1900} INFO - Created Permission View: can read on DAG Run:example_sla_dag
+[2025-11-19T13:29:28.067+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:28.067+0000] {override.py:1900} INFO - Created Permission View: menu access on DAG Run:example_sla_dag
+[2025-11-19T13:29:28.067+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:28.067+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:29:28.078+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:28.078+0000] {dag.py:3262} INFO - Creating ORM DAG for example_sla_dag
+[2025-11-19T13:29:28.091+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:29:28.091+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:26:00+00:00, run_after=2025-11-19 13:28:00+00:00
+[2025-11-19T13:29:28.111+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.211 seconds
+[2025-11-19T13:30:29.533+0000] {processor.py:186} INFO - Started process (PID=9012) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:30:29.534+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:30:29.537+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:30:29.537+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:30:29.551+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:30:29.570+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:30:29.570+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:30:29.591+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:30:29.591+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:28:00+00:00, run_after=2025-11-19 13:30:00+00:00
+[2025-11-19T13:30:29.614+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.088 seconds
+[2025-11-19T13:31:22.481+0000] {processor.py:186} INFO - Started process (PID=9085) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:31:22.488+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:31:22.490+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:31:22.490+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:31:22.501+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:31:22.515+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:31:22.515+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:31:22.533+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:31:22.533+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:28:00+00:00, run_after=2025-11-19 13:30:00+00:00
+[2025-11-19T13:31:22.550+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.073 seconds
+[2025-11-19T13:32:18.176+0000] {processor.py:186} INFO - Started process (PID=9152) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:32:18.178+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:32:18.180+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:32:18.180+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:32:18.192+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:32:18.209+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:32:18.209+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:32:18.237+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:32:18.237+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:30:00+00:00, run_after=2025-11-19 13:32:00+00:00
+[2025-11-19T13:32:18.262+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.091 seconds
+[2025-11-19T13:33:32.948+0000] {processor.py:186} INFO - Started process (PID=9253) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:33:32.950+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:33:32.952+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:33:32.952+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:33:32.962+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:33:32.978+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:33:32.978+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:33:32.996+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:33:32.995+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:30:00+00:00, run_after=2025-11-19 13:32:00+00:00
+[2025-11-19T13:33:33.013+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.070 seconds
+[2025-11-19T13:34:26.781+0000] {processor.py:186} INFO - Started process (PID=9335) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:34:26.783+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:34:26.785+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:34:26.784+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:34:26.800+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:34:26.822+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:34:26.822+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:34:26.851+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:34:26.851+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:32:00+00:00, run_after=2025-11-19 13:34:00+00:00
+[2025-11-19T13:34:26.879+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.103 seconds
+[2025-11-19T13:35:22.605+0000] {processor.py:186} INFO - Started process (PID=9395) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:35:22.606+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:35:22.609+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:35:22.608+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:35:22.619+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:35:22.637+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:35:22.636+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:35:22.657+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:35:22.657+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:32:00+00:00, run_after=2025-11-19 13:34:00+00:00
+[2025-11-19T13:35:22.677+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.076 seconds
+[2025-11-19T13:36:12.965+0000] {processor.py:186} INFO - Started process (PID=9450) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:36:12.967+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:36:12.970+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:36:12.969+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:36:12.987+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:36:13.015+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:36:13.015+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:36:13.039+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:36:13.039+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:34:00+00:00, run_after=2025-11-19 13:36:00+00:00
+[2025-11-19T13:36:13.063+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.102 seconds
+[2025-11-19T13:37:03.843+0000] {processor.py:186} INFO - Started process (PID=9520) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:37:03.844+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:37:03.847+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:37:03.846+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:37:03.860+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:37:03.877+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:37:03.877+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:37:03.899+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:37:03.898+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:34:00+00:00, run_after=2025-11-19 13:36:00+00:00
+[2025-11-19T13:37:03.923+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.085 seconds
+[2025-11-19T13:37:55.355+0000] {processor.py:186} INFO - Started process (PID=9574) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:37:55.356+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:37:55.358+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:37:55.358+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:37:55.368+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:37:55.380+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:37:55.380+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:37:55.397+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:37:55.397+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:34:00+00:00, run_after=2025-11-19 13:36:00+00:00
+[2025-11-19T13:37:55.415+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.064 seconds
+[2025-11-19T13:38:41.519+0000] {processor.py:186} INFO - Started process (PID=9629) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:38:41.520+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:38:41.522+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:38:41.521+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:38:41.532+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:38:41.547+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:38:41.547+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:38:41.567+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:38:41.567+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:36:00+00:00, run_after=2025-11-19 13:38:00+00:00
+[2025-11-19T13:38:41.586+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.071 seconds
+[2025-11-19T13:39:30.634+0000] {processor.py:186} INFO - Started process (PID=9682) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:39:30.636+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:39:30.638+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:39:30.637+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:39:30.649+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:39:30.667+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:39:30.667+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:39:30.689+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:39:30.688+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:36:00+00:00, run_after=2025-11-19 13:38:00+00:00
+[2025-11-19T13:39:30.711+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.081 seconds
+[2025-11-19T13:40:18.514+0000] {processor.py:186} INFO - Started process (PID=9733) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:40:18.515+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:40:18.517+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:40:18.517+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:40:18.530+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:40:18.547+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:40:18.547+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:40:18.566+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:40:18.566+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:38:00+00:00, run_after=2025-11-19 13:40:00+00:00
+[2025-11-19T13:40:18.584+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.074 seconds
+[2025-11-19T13:41:06.661+0000] {processor.py:186} INFO - Started process (PID=9786) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:41:06.662+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:41:06.664+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:41:06.664+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:41:06.673+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:41:06.687+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:41:06.687+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:41:06.705+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:41:06.704+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:38:00+00:00, run_after=2025-11-19 13:40:00+00:00
+[2025-11-19T13:41:06.726+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.070 seconds
+[2025-11-19T13:41:51.391+0000] {processor.py:186} INFO - Started process (PID=9843) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:41:51.397+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:41:51.399+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:41:51.399+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:41:51.412+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:41:51.431+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:41:51.430+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:41:51.453+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:41:51.452+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:38:00+00:00, run_after=2025-11-19 13:40:00+00:00
+[2025-11-19T13:41:51.482+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.096 seconds
+[2025-11-19T13:43:21.741+0000] {processor.py:186} INFO - Started process (PID=10167) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:43:21.748+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:43:21.750+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:43:21.750+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:43:21.758+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:43:21.771+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:43:21.770+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:43:21.786+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:43:21.785+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:40:00+00:00, run_after=2025-11-19 13:42:00+00:00
+[2025-11-19T13:43:21.802+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.065 seconds
+[2025-11-19T13:44:18.147+0000] {processor.py:186} INFO - Started process (PID=10325) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:44:18.148+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:44:18.150+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:44:18.150+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:44:18.158+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:44:18.173+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:44:18.173+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:44:18.189+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:44:18.189+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:42:00+00:00, run_after=2025-11-19 13:44:00+00:00
+[2025-11-19T13:44:18.209+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.066 seconds
+[2025-11-19T13:45:16.926+0000] {processor.py:186} INFO - Started process (PID=10714) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:45:16.933+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:45:16.935+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:45:16.934+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:45:16.945+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:45:16.958+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:45:16.957+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:45:16.974+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:45:16.974+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:42:00+00:00, run_after=2025-11-19 13:44:00+00:00
+[2025-11-19T13:45:16.992+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.070 seconds
+[2025-11-19T13:46:11.439+0000] {processor.py:186} INFO - Started process (PID=10775) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:46:11.441+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:46:11.443+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:46:11.442+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:46:11.451+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:46:11.462+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:46:11.462+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:46:11.476+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:46:11.476+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:44:00+00:00, run_after=2025-11-19 13:46:00+00:00
+[2025-11-19T13:46:11.496+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.062 seconds
+[2025-11-19T13:47:03.311+0000] {processor.py:186} INFO - Started process (PID=10835) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:47:03.313+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:47:03.315+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:47:03.314+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:47:03.324+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:47:03.336+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:47:03.336+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:47:03.353+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:47:03.353+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:44:00+00:00, run_after=2025-11-19 13:46:00+00:00
+[2025-11-19T13:47:03.372+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.064 seconds
+[2025-11-19T13:47:54.571+0000] {processor.py:186} INFO - Started process (PID=10891) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:47:54.572+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:47:54.574+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:47:54.574+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:47:54.587+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:47:54.607+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:47:54.606+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:47:54.632+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:47:54.631+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:44:00+00:00, run_after=2025-11-19 13:46:00+00:00
+[2025-11-19T13:47:54.657+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.092 seconds
+[2025-11-19T13:48:44.878+0000] {processor.py:186} INFO - Started process (PID=10947) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:48:44.880+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:48:44.882+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:48:44.882+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:48:44.891+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:48:44.904+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:48:44.904+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:48:44.921+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:48:44.921+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:46:00+00:00, run_after=2025-11-19 13:48:00+00:00
+[2025-11-19T13:48:44.938+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.063 seconds
+[2025-11-19T13:49:37.704+0000] {processor.py:186} INFO - Started process (PID=11010) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:49:37.712+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:49:37.714+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:49:37.714+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:49:37.724+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:49:37.737+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:49:37.737+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:49:37.757+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:49:37.756+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:46:00+00:00, run_after=2025-11-19 13:48:00+00:00
+[2025-11-19T13:49:37.782+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.083 seconds
+[2025-11-19T13:50:32.690+0000] {processor.py:186} INFO - Started process (PID=11084) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:50:32.698+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:50:32.700+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:50:32.699+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:50:32.709+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:50:32.726+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:50:32.726+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:50:32.744+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:50:32.744+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:48:00+00:00, run_after=2025-11-19 13:50:00+00:00
+[2025-11-19T13:50:32.764+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.078 seconds
+[2025-11-19T13:51:26.747+0000] {processor.py:186} INFO - Started process (PID=11160) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:51:26.748+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:51:26.750+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:51:26.749+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:51:26.758+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:51:26.771+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:51:26.771+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:51:26.790+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:51:26.790+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:48:00+00:00, run_after=2025-11-19 13:50:00+00:00
+[2025-11-19T13:51:26.811+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.069 seconds
+[2025-11-19T13:52:17.949+0000] {processor.py:186} INFO - Started process (PID=11569) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:52:17.956+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:52:17.958+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:52:17.958+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:52:17.969+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:52:17.983+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:52:17.982+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:52:18.001+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:52:18.001+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:50:00+00:00, run_after=2025-11-19 13:52:00+00:00
+[2025-11-19T13:52:18.021+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.077 seconds
+[2025-11-19T13:53:07.327+0000] {processor.py:186} INFO - Started process (PID=11643) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:53:07.328+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:53:07.330+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:53:07.330+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:53:07.339+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:53:07.351+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:53:07.351+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:53:07.368+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:53:07.368+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:50:00+00:00, run_after=2025-11-19 13:52:00+00:00
+[2025-11-19T13:53:07.388+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.065 seconds
+[2025-11-19T13:54:02.879+0000] {processor.py:186} INFO - Started process (PID=11702) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:54:02.881+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:54:02.882+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:54:02.882+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:54:02.894+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:54:02.907+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:54:02.907+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:54:02.924+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:54:02.924+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:52:00+00:00, run_after=2025-11-19 13:54:00+00:00
+[2025-11-19T13:54:02.947+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.072 seconds
+[2025-11-19T13:54:58.107+0000] {processor.py:186} INFO - Started process (PID=11764) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:54:58.114+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:54:58.116+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:54:58.116+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:54:58.125+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:54:58.139+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:54:58.138+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:54:58.157+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:54:58.156+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:52:00+00:00, run_after=2025-11-19 13:54:00+00:00
+[2025-11-19T13:54:58.176+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.075 seconds
+[2025-11-19T13:55:51.184+0000] {processor.py:186} INFO - Started process (PID=11819) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:55:51.185+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:55:51.187+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:55:51.187+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:55:51.198+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:55:51.211+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:55:51.211+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:55:51.229+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:55:51.229+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:52:00+00:00, run_after=2025-11-19 13:54:00+00:00
+[2025-11-19T13:55:51.249+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.069 seconds
+[2025-11-19T13:56:42.944+0000] {processor.py:186} INFO - Started process (PID=11876) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:56:42.952+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:56:42.953+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:56:42.953+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:56:42.961+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:56:42.973+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:56:42.973+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:56:42.988+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:56:42.988+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:54:00+00:00, run_after=2025-11-19 13:56:00+00:00
+[2025-11-19T13:56:43.006+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.066 seconds
+[2025-11-19T13:57:32.680+0000] {processor.py:186} INFO - Started process (PID=11933) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:57:32.681+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:57:32.683+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:57:32.683+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:57:32.691+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:57:32.704+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:57:32.704+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:57:32.722+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:57:32.721+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:54:00+00:00, run_after=2025-11-19 13:56:00+00:00
+[2025-11-19T13:57:32.741+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.066 seconds
+[2025-11-19T13:58:27.810+0000] {processor.py:186} INFO - Started process (PID=11989) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:58:27.811+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:58:27.813+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:58:27.813+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:58:27.820+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:58:27.831+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:58:27.830+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:58:27.846+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:58:27.846+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:56:00+00:00, run_after=2025-11-19 13:58:00+00:00
+[2025-11-19T13:58:27.866+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.061 seconds
+[2025-11-19T13:59:20.832+0000] {processor.py:186} INFO - Started process (PID=12048) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:59:20.833+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T13:59:20.835+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:59:20.835+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:59:20.845+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T13:59:20.856+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:59:20.856+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T13:59:20.873+0000] {logging_mixin.py:190} INFO - [2025-11-19T13:59:20.873+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:56:00+00:00, run_after=2025-11-19 13:58:00+00:00
+[2025-11-19T13:59:20.893+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.065 seconds
+[2025-11-19T14:00:14.541+0000] {processor.py:186} INFO - Started process (PID=12105) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T14:00:14.548+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T14:00:14.549+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:00:14.549+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T14:00:14.557+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T14:00:14.568+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:00:14.568+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T14:00:14.586+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:00:14.586+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:58:00+00:00, run_after=2025-11-19 14:00:00+00:00
+[2025-11-19T14:00:14.603+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.066 seconds
+[2025-11-19T14:01:07.129+0000] {processor.py:186} INFO - Started process (PID=12160) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T14:01:07.137+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T14:01:07.141+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:01:07.140+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T14:01:07.160+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T14:01:07.190+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:01:07.190+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T14:01:07.226+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:01:07.226+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 13:58:00+00:00, run_after=2025-11-19 14:00:00+00:00
+[2025-11-19T14:01:07.265+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.145 seconds
+[2025-11-19T14:02:01.525+0000] {processor.py:186} INFO - Started process (PID=12222) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T14:02:01.528+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T14:02:01.532+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:02:01.531+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T14:02:01.547+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T14:02:01.566+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:02:01.566+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T14:02:01.595+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:02:01.594+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 14:00:00+00:00, run_after=2025-11-19 14:02:00+00:00
+[2025-11-19T14:02:01.622+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.107 seconds
+[2025-11-19T14:02:52.794+0000] {processor.py:186} INFO - Started process (PID=12284) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T14:02:52.795+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T14:02:52.797+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:02:52.796+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T14:02:52.806+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T14:02:52.818+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:02:52.818+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T14:02:52.835+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:02:52.835+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 14:00:00+00:00, run_after=2025-11-19 14:02:00+00:00
+[2025-11-19T14:02:52.853+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.063 seconds
+[2025-11-19T14:03:46.016+0000] {processor.py:186} INFO - Started process (PID=12343) to work on /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T14:03:46.018+0000] {processor.py:914} INFO - Processing file /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2025-11-19T14:03:46.019+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:03:46.019+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T14:03:46.031+0000] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py
+[2025-11-19T14:03:46.045+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:03:46.045+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-19T14:03:46.064+0000] {logging_mixin.py:190} INFO - [2025-11-19T14:03:46.064+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2025-11-19 14:00:00+00:00, run_after=2025-11-19 14:02:00+00:00
+[2025-11-19T14:03:46.083+0000] {processor.py:208} INFO - Processing /home/ritesh/airflow/airflow_venv/lib/python3.12/site-packages/airflow/example_dags/example_sla_dag.py took 0.071 seconds
