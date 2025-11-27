@@ -1,0 +1,21 @@
+# NOTE: WSL (Windows Subsystem for Linux) is required to run this project on Windows.
+# It cannot be installed via pip and is not part of Python dependencies.
+
+pyspark==3.5.0
+delta-spark==3.1.0
+pandas==2.2.2
+numpy==1.26.4
+
+confluent-kafka==2.3.0
+
+apache-airflow==2.10.2
+apache-airflow-providers-apache-spark==4.1.0
+apache-airflow-providers-postgres==5.7.0
+
+pendulum==3.0.0
+python-dotenv==1.0.1
+
+fastapi==0.115.0
+uvicorn==0.30.3
+
+requests==2.32.3
